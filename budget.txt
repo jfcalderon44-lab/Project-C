@@ -1,0 +1,5 @@
+2500.00
+3
+150.00 Expenses Food 12/05/2026
+25.00 Expenses Bills 10/23/2026
+600.00 Expenses Other 11/22/2026
